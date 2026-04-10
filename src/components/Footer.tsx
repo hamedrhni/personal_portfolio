@@ -29,20 +29,20 @@ export function Footer() {
         </div>
 
         {/* Contact Area */}
-        <div className="grid grid-cols-12 gap-x-[18px] gap-y-5 mt-16">
-          <div className="col-span-6">
-            <figure className="inline-block w-[60px] h-[60px] rounded-full overflow-hidden mr-3 align-middle">
+        <div className="flex flex-col md:grid md:grid-cols-12 gap-x-[18px] gap-y-8 mt-10 md:mt-16">
+          <div className="md:col-span-6">
+            <figure className="inline-block w-[50px] h-[50px] md:w-[60px] md:h-[60px] rounded-full overflow-hidden mr-3 align-middle">
               <img
                 src="/images/hamed-headshot.png"
                 alt="Hamed Rahmani"
                 className="w-full h-full object-cover"
               />
             </figure>
-            <span className="text-[4.2vw] font-[450]">
+            <span className="text-[24px] md:text-[4.2vw] font-[450]">
               I&apos;d love to hear from you!
             </span>
           </div>
-          <div className="col-span-6 flex items-end gap-[15px] pb-[30px]">
+          <div className="md:col-span-6 flex flex-col sm:flex-row items-start sm:items-end gap-3 sm:gap-[15px] md:pb-[30px]">
             <a
               href="https://mail.google.com/mail/?view=cm&fs=1&to=hamedrhn@gmail.com&su=Hello%20Hamed"
               target="_blank"
@@ -63,7 +63,7 @@ export function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="flex justify-between text-[17px] mt-8">
+        <div className="flex flex-col sm:flex-row justify-between gap-2 text-[14px] md:text-[17px] mt-8">
           <span>&copy;2026 Hamed Rahmani</span>
           <a
             href="https://smith-cordell.com"

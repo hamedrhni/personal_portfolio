@@ -49,7 +49,7 @@ export function TestimonialsSection() {
         >
           {testimonials.map((testimonial, index) => (
             <div key={index} className="w-full flex-shrink-0 px-[3.5vw]">
-              <blockquote className="text-[42px] font-[450] leading-[50.4px] mt-[42px] mb-[21px]">
+              <blockquote className="text-[22px] md:text-[42px] font-[450] leading-[1.3] md:leading-[50.4px] mt-[42px] mb-[21px]">
                 &ldquo;{testimonial.quote}&rdquo;
               </blockquote>
               <div className="text-[20px] font-[450] leading-[30px]">

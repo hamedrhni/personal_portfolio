@@ -54,8 +54,8 @@ export function StatementSection() {
 
   return (
     <section ref={sectionRef} className="py-[60px] px-[3.5vw]">
-      <div className="flex justify-between items-end gap-8">
-        <p className="text-[42px] font-[450] leading-[50.4px] text-[#1a1a1a] max-w-[540px]">
+      <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-8">
+        <p className="text-[28px] md:text-[42px] font-[450] leading-[1.2] md:leading-[50.4px] text-[#1a1a1a] max-w-[540px]">
           {words.map((word, wi) => (
             <span key={wi} className="inline-block whitespace-nowrap mr-[0.25em]">
               {word.split("").map((char, ci) => {
