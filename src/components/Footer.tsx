@@ -65,13 +65,6 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="flex flex-col sm:flex-row justify-between gap-2 text-[14px] md:text-[17px] mt-8">
           <span>&copy;2026 Hamed Rahmani</span>
-          <a
-            href="https://smith-cordell.com"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Made with &hearts; by studio:sc&reg;
-          </a>
         </div>
       </div>
     </footer>

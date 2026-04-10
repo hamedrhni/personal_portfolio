@@ -29,7 +29,11 @@ export function Header() {
 
   return (
     <>
-      <header className="absolute top-0 left-0 right-0 z-[1000] flex justify-between items-center px-[3.5vw] py-6 bg-transparent">
+      <header
+        className={`${
+          mobileOpen ? "fixed" : "absolute"
+        } md:absolute top-0 left-0 right-0 z-[1100] flex justify-between items-center px-[3.5vw] py-6 bg-transparent`}
+      >
         <Link
           href="/"
           className="text-[18px] md:text-[20px] font-[450] text-[var(--color-dark)] relative z-[1100]"
