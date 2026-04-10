@@ -24,10 +24,6 @@ export const metadata: Metadata = {
   title: "Hamed Rahmani — Financial Data Analyst & PhD Researcher",
   description:
     "Financial Data Specialist with 8+ years bridging General Ledger accounting and Data Science. PhD Candidate at Maastricht University applying Machine Learning to economic policy research.",
-  icons: {
-    icon: "/seo/favicon.jpg",
-    apple: "/seo/webclip.jpg",
-  },
   openGraph: {
     images: ["/seo/ogimage.jpg"],
   },

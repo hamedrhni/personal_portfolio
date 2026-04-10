@@ -44,7 +44,9 @@ export function Footer() {
           </div>
           <div className="col-span-6 flex items-end gap-[15px] pb-[30px]">
             <a
-              href="mailto:hamedrhn@gmail.com"
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=hamedrhn@gmail.com&su=Hello%20Hamed"
+              target="_blank"
+              rel="noopener noreferrer"
               className="pill-button border-white text-white hover:bg-white hover:text-[#1a1a1a]"
             >
               Email me <span>&rarr;</span>
